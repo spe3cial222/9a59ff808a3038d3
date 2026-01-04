@@ -1,0 +1,447 @@
+[Script Info]
+Title: English (US)
+ScaledBorderAndShadow: yes
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: sign_generic,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0010,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:03.98,0:00:05.73,Default,Three,0000,0000,0000,,Earthys?
+Dialogue: 0,0:00:06.30,0:00:07.86,Default,Yuke,0000,0000,0000,,They specifically requested us.
+Dialogue: 0,0:00:07.86,0:00:09.48,Default,Marina,0000,0000,0000,,Sweet! Let's do it!
+Dialogue: 0,0:00:09.48,0:00:11.78,Default,Yuke,0000,0000,0000,,Now, hang on. Just listen first.
+Dialogue: 0,0:00:11.78,0:00:12.74,Default,Marina,0000,0000,0000,,Fine.
+Dialogue: 0,0:00:12.74,0:00:17.05,Default,Silk,0000,0000,0000,,That's the long-standing equipment\Nworkshop in Qualto, right?
+Dialogue: 0,0:00:17.05,0:00:19.14,Default,Silk,0000,0000,0000,,My bow came from Earthys.
+Dialogue: 0,0:00:19.14,0:00:21.25,Default,Silk,0000,0000,0000,,Yeah. I know about them, too.
+Dialogue: 0,0:00:21.25,0:00:23.84,Default,Silk,0000,0000,0000,,And they chose us specifically?
+Dialogue: 0,0:00:23.84,0:00:25.25,Default,Silk,0000,0000,0000,,But why Clover?
+Dialogue: 0,0:00:25.71,0:00:27.75,Default,Yuke,0000,0000,0000,,Probably because their \Ntheme for the season...
+Dialogue: 0,0:00:28.30,0:00:29.50,Default,Yuke,0000,0000,0000,,is this.
+Dialogue: 0,0:00:30.07,0:00:32.99,Default,Silk,0000,0000,0000,,"A new style for lady adventurers."
+Dialogue: 0,0:00:32.99,0:00:36.14,Default,Marina,0000,0000,0000,,"Set out on a new adventure \Nthat's stylish yet safe."
+Dialogue: 0,0:00:36.14,0:00:38.01,Default,Silk,0000,0000,0000,,So it's to help promote this?
+Dialogue: 0,0:00:38.32,0:00:43.04,Default,Yuke,0000,0000,0000,,You three will wear the latest armor \Nfrom Earthys to conquer a dungeon,
+Dialogue: 0,0:00:43.04,0:00:45.52,Default,Yuke,0000,0000,0000,,and they'll use the footage for promotion.
+Dialogue: 0,0:00:45.52,0:00:48.77,Default,Yuke,0000,0000,0000,,In other words, you'd be the \Nposter girls for their new line.
+Dialogue: 0,0:00:48.77,0:00:51.11,Default,Marina,0000,0000,0000,,What? Us?!
+Dialogue: 0,0:00:51.93,0:00:53.61,Default,Rain,0000,0000,0000,,We've gotta do it.
+Dialogue: 0,0:00:53.61,0:00:56.28,Default,Rain,0000,0000,0000,,It came from Yuke. \NThat's all I needed to know.
+Dialogue: 0,0:00:56.76,0:00:58.17,Default,Silk,0000,0000,0000,,Let's accept it, then.
+Dialogue: 0,0:00:58.17,0:01:01.37,Default,Silk,0000,0000,0000,,I particularly like this \Npart about the reward.
+Dialogue: 0,0:01:01.37,0:01:05.37,Default,Silk,0000,0000,0000,,"The armor you use to carry out \Nthis quest is yours to keep."
+Dialogue: 0,0:01:05.37,0:01:09.36,Default,Marina,0000,0000,0000,,Oh, that's awesome! \NWe get both money and armor!
+Dialogue: 0,0:01:09.36,0:01:11.36,Default,Marina,0000,0000,0000,,We'll do it! We'll do it, Yuke!
+Dialogue: 0,0:01:11.36,0:01:12.05,Default,Rain,0000,0000,0000,,Yeah.
+Dialogue: 0,0:01:12.42,0:01:13.60,Default,Yuke,0000,0000,0000,,Okay, then.
+Dialogue: 0,0:01:13.60,0:01:20.12,Default,Yuke,0000,0000,0000,,"Conquer a dungeon in the latest armor \Nfrom Earthys" is Clover's next quest.
+Dialogue: 0,0:01:20.12,0:01:21.22,Default,Three,0000,0000,0000,,Right!
+Dialogue: 0,0:01:21.22,0:01:24.31,Default,Marina,0000,0000,0000,,So... what's the dungeon we have to conquer?
+Dialogue: 0,0:01:24.64,0:01:28.31,Default,Yuke,0000,0000,0000,,It's a bit far, but it's in Qualto,\N where Earthys is.
+Dialogue: 0,0:01:29.24,0:01:31.34,Default,Yuke,0000,0000,0000,,The Aion Ruins Dungeon.
+Dialogue: 0,0:01:40.12,0:01:47.08,sign_generic,Title,0000,0000,0000,,{\an8\b1\fnGeorgia\fs18\blur2\bord1.5\c&H331F18&\3c&HCBCBCB&}I Left My A-Rank Party to Help My Former \NStudents Reach the Dungeon Depths
+Dialogue: 0,0:03:01.95,0:03:08.00,sign_generic,Title,0000,0000,0000,,{\b1\c&H2B19DC&\bord1.5\3c&HF5F5F5&\fade(450,450)\fs12\an7\pos(424.253,295.236)}Episode 4:
+Dialogue: 0,0:03:01.95,0:03:08.00,sign_generic,Title,0000,0000,0000,,{\b1\c&H2B19DC&\bord1.5\3c&HF5F5F5&\fade(450,450)\fs15\an8\pos(541.458,268.215)}Shadow Stalker
+Dialogue: 0,0:03:06.24,0:03:09.98,top,Yuke,0000,0000,0000,,I came here with Thunder Pike a few \Ntimes when we were just starting out.
+Dialogue: 0,0:03:09.98,0:03:11.46,Default,Marina,0000,0000,0000,,Sorry for the wait, Yuke!
+Dialogue: 0,0:03:22.89,0:03:24.37,Default,Marina,0000,0000,0000,,Ta-da!
+Dialogue: 0,0:03:24.80,0:03:26.67,Default,Silk,0000,0000,0000,,Wh-What do you think?
+Dialogue: 0,0:03:26.67,0:03:28.22,Default,Rain,0000,0000,0000,,Do they suit us?
+Dialogue: 0,0:03:28.70,0:03:31.73,Default,Yuke,0000,0000,0000,,You all look great! They're really cute!
+Dialogue: 0,0:03:34.36,0:03:35.61,Default,Yuke,0000,0000,0000,,How do they feel?
+Dialogue: 0,0:03:35.61,0:03:37.98,Default,Marina,0000,0000,0000,,Light and easy to move in! I like it!
+Dialogue: 0,0:03:38.54,0:03:40.57,Default,Silk,0000,0000,0000,,And this new bow...
+Dialogue: 0,0:03:40.57,0:03:43.11,Default,Silk,0000,0000,0000,,I'm not used to it yet, \Nbut I think I'll be fine.
+Dialogue: 0,0:03:43.46,0:03:47.74,Default,Rain,0000,0000,0000,,It's great. I love that these \Npieces are all artifacts.
+Dialogue: 0,0:03:47.74,0:03:49.62,Default,Rain,0000,0000,0000,,They'll look great in streams!
+Dialogue: 0,0:03:49.91,0:03:52.12,Default,Yuke,0000,0000,0000,,Just the thing for an artifact freak, huh?
+Dialogue: 0,0:03:53.76,0:03:57.22,Default,Marina,0000,0000,0000,,And they're paying us money \Non top of giving us all this!
+Dialogue: 0,0:03:57.22,0:03:58.94,Default,Marina,0000,0000,0000,,They're so generous!
+Dialogue: 0,0:03:58.94,0:04:00.63,Default,Marina,0000,0000,0000,,Thanks, Earthys!
+Dialogue: 0,0:04:01.15,0:04:04.01,Default,Yuke,0000,0000,0000,,Thank them after we finish the quest.
+Dialogue: 0,0:04:04.01,0:04:06.00,Default,Yuke,0000,0000,0000,,This time, instead of a livestream,
+Dialogue: 0,0:04:06.00,0:04:09.26,Default,Yuke,0000,0000,0000,,we'll be giving Earthys a \Nrecording of our conquest.
+Dialogue: 0,0:04:09.26,0:04:11.17,Default,Yuke,0000,0000,0000,,Let's have fun, but be careful.
+Dialogue: 0,0:04:11.17,0:04:12.27,Default,Camerat,0000,0000,0000,,Recording started.
+Dialogue: 0,0:04:12.53,0:04:13.38,Default,Marina/Silk,0000,0000,0000,,Right!
+Dialogue: 0,0:04:16.77,0:04:19.90,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\fs23\an8\3c&HE8E8E8&\pos(320,275)}Aion Ruins Dungeon, First Floor
+Dialogue: 0,0:04:26.46,0:04:29.58,Default,Yuke,0000,0000,0000,,The Aion Ruins Dungeon is fairly old.
+Dialogue: 0,0:04:29.58,0:04:33.38,Default,Yuke,0000,0000,0000,,It's not very big, only four floors deep.
+Dialogue: 0,0:04:33.38,0:04:36.58,Default,Yuke,0000,0000,0000,,The entrance to the main dungeon,
+Dialogue: 0,0:04:33.50,0:04:38.63,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,200)\fs18\an8\3c&HE8E8E8&\pos(550.559,125.596)\c&HE4ECEA&\bord0}Aion Ruins Dungeon
+Dialogue: 0,0:04:35.75,0:04:38.63,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(200,200)\fs15\an8\3c&HE8E8E8&\c&HE4ECEA&\bord0\pos(135.553,126.391)}Au Dread Abandoned City Dungeon
+Dialogue: 0,0:04:36.58,0:04:40.00,Default,Yuke,0000,0000,0000,,the Au Dread Abandoned City Dungeon, \Nis located at its deepest point.
+Dialogue: 0,0:04:40.00,0:04:44.16,Default,Yuke,0000,0000,0000,,In other words, this is a passage to the \Nmain dungeon that also functions as a dungeon.
+Dialogue: 0,0:04:44.83,0:04:48.18,Default,Yuke,0000,0000,0000,,The quest objective is to reach \Nthe Abandoned City Dungeon.
+Dialogue: 0,0:04:51.08,0:04:55.83,Default,Yuke,0000,0000,0000,,There are stairways we can use to go \Ndown at the eastern and western edges,
+Dialogue: 0,0:04:55.83,0:04:57.06,Default,Yuke,0000,0000,0000,,so let's head there first.
+Dialogue: 0,0:04:57.51,0:05:01.17,Default,Marina,0000,0000,0000,,Wouldn't it be faster to drop down \Nthrough the atrium with a rope?
+Dialogue: 0,0:05:01.17,0:05:03.44,Default,Yuke,0000,0000,0000,,Other people have thought \Nthe same thing, but...
+Dialogue: 0,0:05:04.43,0:05:05.32,Default,Yuke,0000,0000,0000,,Watch.
+Dialogue: 0,0:05:08.96,0:05:11.05,Default,Yuke,0000,0000,0000,,It's likely because it's become a labyrinth.
+Dialogue: 0,0:05:11.05,0:05:14.44,Default,Yuke,0000,0000,0000,,Phase distortion prevents \Nanything from passing through.
+Dialogue: 0,0:05:14.44,0:05:15.71,Default,Marina,0000,0000,0000,,Don't fall, whatever you do.
+Dialogue: 0,0:05:16.07,0:05:17.10,Default,Marina,0000,0000,0000,,Right!
+Dialogue: 0,0:05:17.10,0:05:18.21,Default,Silk,0000,0000,0000,,Understood.
+Dialogue: 0,0:05:20.08,0:05:22.56,Default,Yuke,0000,0000,0000,,Rain, did I do something wrong?
+Dialogue: 0,0:05:22.56,0:05:25.10,Default,Yuke,0000,0000,0000,,You've seemed kind of angry for a while now.
+Dialogue: 0,0:05:27.91,0:05:30.97,Default,Marina,0000,0000,0000,,She's not, Yuke. It's because \Nyou didn't say anything.
+Dialogue: 0,0:05:31.97,0:05:35.23,Default,Silk,0000,0000,0000,,You just don't understand a \Nwoman's heart, Mr. Feldio.
+Dialogue: 0,0:05:37.04,0:05:40.36,Default,Yuke,0000,0000,0000,,You changed the color of your ribbon \Nto match the new armor, right?
+Dialogue: 0,0:05:41.04,0:05:43.48,Default,Yuke,0000,0000,0000,,It really suits you. You look cute.
+Dialogue: 0,0:05:45.59,0:05:46.99,Default,Yuke,0000,0000,0000,,H-Hey... What's wrong?
+Dialogue: 0,0:05:47.62,0:05:49.39,Default,Marina,0000,0000,0000,,You went too far, Yuke.
+Dialogue: 0,0:05:49.39,0:05:52.04,Default,Marina,0000,0000,0000,,Don't debuff her.
+Dialogue: 0,0:05:52.04,0:05:53.95,Default,Silk,0000,0000,0000,,That's right, Mr. Feldio.
+Dialogue: 0,0:05:55.45,0:05:57.87,Default,Rain,0000,0000,0000,,I'm okay now. Let's go.
+Dialogue: 0,0:05:59.59,0:06:01.09,Default,Yuke,0000,0000,0000,,R-Right...
+Dialogue: 0,0:06:01.09,0:06:04.59,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\fs22\an8\3c&HE8E8E8&\pos(320,275)}Second Floor
+Dialogue: 0,0:06:05.80,0:06:06.59,Default,Yuke,0000,0000,0000,,Ah.
+Dialogue: 0,0:06:07.13,0:06:08.22,Default,Yuke,0000,0000,0000,,There's a trap.
+Dialogue: 0,0:06:09.60,0:06:11.22,Default,Yuke,0000,0000,0000,,Stay back.
+Dialogue: 0,0:06:20.16,0:06:22.56,Default,Yuke,0000,0000,0000,,Okay, it's safe now. Let's move on.
+Dialogue: 0,0:06:26.64,0:06:27.57,Default,Yuke,0000,0000,0000,,All good?
+Dialogue: 0,0:06:28.32,0:06:30.32,Default,Marina,0000,0000,0000,,Yeah. We can fit through.
+Dialogue: 0,0:06:30.98,0:06:34.58,Default,Marina,0000,0000,0000,,Maybe it's good that this \Nnew armor fits so snugly.
+Dialogue: 0,0:06:37.88,0:06:39.76,Default,Yuke,0000,0000,0000,,The stairway's just ahead.
+Dialogue: 0,0:06:39.76,0:06:41.50,Default,Yuke,0000,0000,0000,,Let's stop for a quick\Nmeal when we get there.
+Dialogue: 0,0:06:41.93,0:06:43.63,Default,Rain,0000,0000,0000,,What kind of soup do we have today?
+Dialogue: 0,0:06:44.16,0:06:47.37,Default,Yuke,0000,0000,0000,,That'll depend on the soup stock.
+Dialogue: 0,0:06:47.37,0:06:49.38,Default,Yuke,0000,0000,0000,,I hope it turns out to be one you like, Rain.
+Dialogue: 0,0:06:51.54,0:06:53.33,Default,Marina,0000,0000,0000,,No fair catering to Rain!
+Dialogue: 0,0:06:53.33,0:06:55.42,Default,Marina,0000,0000,0000,,It's gonna be one I like today!
+Dialogue: 0,0:06:55.42,0:06:57.72,Default,Silk,0000,0000,0000,,Personally, I like milk stew.
+Dialogue: 0,0:07:00.48,0:07:01.62,Default,Yuke,0000,0000,0000,,Prepare for battle.
+Dialogue: 0,0:07:08.82,0:07:12.32,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\fs25\an8\3c&HE8E8E8&\pos(320,272.616)}Orcs
+Dialogue: 0,0:07:14.00,0:07:15.45,Default,Silk,0000,0000,0000,,Orcs!
+Dialogue: 0,0:07:17.33,0:07:18.33,Default,Yuke,0000,0000,0000,,Silk!
+Dialogue: 0,0:07:18.77,0:07:22.47,Default,Yuke,0000,0000,0000,,I know they say Orcs are the \Narchenemies of the elves,
+Dialogue: 0,0:07:22.47,0:07:25.09,Default,Yuke,0000,0000,0000,,but you need to remain calm, okay?
+Dialogue: 0,0:07:25.09,0:07:29.42,Default,Silk,0000,0000,0000,,I know, but we must make \Nsure we eliminate them.
+Dialogue: 0,0:07:29.42,0:07:31.09,Default,Silk,0000,0000,0000,,We can't let a single one escape.
+Dialogue: 0,0:07:31.47,0:07:35.57,Default,Yuke,0000,0000,0000,,Okay, there are four, and they're \Ndressed like low-ranked soldiers.
+Dialogue: 0,0:07:35.57,0:07:37.96,Default,Yuke,0000,0000,0000,,They'd be considered C-rank monsters,
+Dialogue: 0,0:07:37.96,0:07:40.10,Default,Yuke,0000,0000,0000,,but stay alert and assume \Nthey're a step ahead.
+Dialogue: 0,0:07:40.87,0:07:43.60,Default,Yuke,0000,0000,0000,,We'll strike first with magic and arrows.
+Dialogue: 0,0:07:43.60,0:07:46.15,Default,Yuke,0000,0000,0000,,Then Marina will attack, and \NSilk will provide backup.
+Dialogue: 0,0:07:46.15,0:07:46.94,Default,Rain,0000,0000,0000,,What about me?
+Dialogue: 0,0:07:46.94,0:07:49.15,Default,Yuke,0000,0000,0000,,Hit the big one first.
+Dialogue: 0,0:07:49.15,0:07:51.26,Default,Yuke,0000,0000,0000,,I want to reduce their \Nnumbers as much as possible.
+Dialogue: 0,0:07:51.26,0:07:52.57,Default,Yuke,0000,0000,0000,,Physical Enchant!
+Dialogue: 0,0:07:52.82,0:07:54.32,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&H69FAEE&\bord1\fade(400,1)\3c&H588C91&\4c&H588C91&\pos(393.948,97.74)}Enhanced Stamina
+Dialogue: 0,0:07:53.07,0:07:54.32,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&H3100E6&\bord1\fade(300,1)\shad1\3c&H874D7E&\4c&H874D7E&\fs15\frz6.841\pos(118.846,295.907)}Enhanced\N Arm Strength
+Dialogue: 0,0:07:53.32,0:07:54.32,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HECFF51&\bord1\fade(300,1)\3c&HBE8F26&\shad1\4c&HBE8F26&\fs15\frz8.694\pos(566.405,283.088)}Enhanced \NLeg Strength
+Dialogue: 0,0:07:54.32,0:07:57.33,Default,Rain,0000,0000,0000,,Flames, rage like a furious beast...
+Dialogue: 0,0:07:57.33,0:07:57.83,Default,Yuke,0000,0000,0000,,Ready?
+Dialogue: 0,0:07:58.34,0:07:59.28,Default,Silk,0000,0000,0000,,Always.
+Dialogue: 0,0:07:59.28,0:08:00.00,Default,Marina,0000,0000,0000,,Yes!
+Dialogue: 0,0:08:00.00,0:08:00.45,Default,Yuke,0000,0000,0000,,Rain!
+Dialogue: 0,0:08:00.45,0:08:02.81,Default,Rain,0000,0000,0000,,...and burn the evil ones to ash!
+Dialogue: 0,0:08:02.81,0:08:05.96,Default,Rain,0000,0000,0000,,Grade 4 Magic: Fire Ball!
+Dialogue: 0,0:08:09.38,0:08:12.39,Default,Yuke,0000,0000,0000,,Check! Scroll of Rock Blast!
+Dialogue: 0,0:08:21.36,0:08:22.18,Default,Marina,0000,0000,0000,,Two left!
+Dialogue: 0,0:08:22.51,0:08:24.06,Default,Yuke,0000,0000,0000,,Paralyze! Slow!
+Dialogue: 0,0:08:24.94,0:08:27.06,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HA926D5&\bord1\fade(500,1)\3c&H995B7B&\shad1\4c&H946174&\frz9.276\pos(526.653,248.121)}Paralyze
+Dialogue: 0,0:08:25.19,0:08:27.06,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&H50C852&\bord1\fade(500,1)\3c&H324923&\shad1\4c&H3C592A&\frz7.719\pos(339.821,169.445)}Slow
+Dialogue: 0,0:08:27.06,0:08:28.57,Default,Marina,0000,0000,0000,,Magic Blade!
+Dialogue: 0,0:08:39.58,0:08:41.12,Default,Silk,0000,0000,0000,,Just die already.
+Dialogue: 0,0:08:41.41,0:08:42.62,Default,Marina,0000,0000,0000,,Nice one, Silk!
+Dialogue: 0,0:08:43.06,0:08:43.71,Default,Yuke,0000,0000,0000,,Finish it!
+Dialogue: 0,0:08:43.71,0:08:44.68,Default,Marina,0000,0000,0000,,Right!
+Dialogue: 0,0:08:53.71,0:08:56.02,Default,Yuke,0000,0000,0000,,Okay, they're down.
+Dialogue: 0,0:08:56.02,0:08:57.89,Default,Silk,0000,0000,0000,,That worked out well.
+Dialogue: 0,0:09:01.38,0:09:02.77,Default,Yuke,0000,0000,0000,,Have you calmed down a bit?
+Dialogue: 0,0:09:03.40,0:09:05.52,Default,Silk,0000,0000,0000,,Yes... I'm sorry.
+Dialogue: 0,0:09:05.52,0:09:08.88,Default,Silk,0000,0000,0000,,I just can't help becoming \Nenraged when I see Orcs.
+Dialogue: 0,0:09:08.88,0:09:10.56,Default,Yuke,0000,0000,0000,,That's part of being an elf.
+Dialogue: 0,0:09:10.56,0:09:11.78,Default,Yuke,0000,0000,0000,,Don't worry about it.
+Dialogue: 0,0:09:12.87,0:09:16.91,Default,Silk,0000,0000,0000,,You're not going to say, \N"But you're a dark elf"?
+Dialogue: 0,0:09:17.34,0:09:18.62,Default,Yuke,0000,0000,0000,,You're Silk, aren't you?
+Dialogue: 0,0:09:20.22,0:09:24.98,Default,Yuke,0000,0000,0000,,The thing about dark elves betraying \Nthe elves is just superstition.
+Dialogue: 0,0:09:24.98,0:09:28.75,Default,Yuke,0000,0000,0000,,Besides, as far as I'm \Nconcerned, we're on your side.
+Dialogue: 0,0:09:29.27,0:09:31.00,Default,Silk,0000,0000,0000,,Mr. Feldio...
+Dialogue: 0,0:09:31.28,0:09:34.07,Default,Yuke,0000,0000,0000,,Rain's the one who said \Nit first, and look at her.
+Dialogue: 0,0:09:34.07,0:09:37.14,Default,Yuke,0000,0000,0000,,You'd think she was a dwarf, \Nthe way she loves artifacts.
+Dialogue: 0,0:09:37.14,0:09:39.97,Default,Rain,0000,0000,0000,,Rude! Artifacts are what dreams are made of!
+Dialogue: 0,0:09:39.97,0:09:41.01,Default,Yuke,0000,0000,0000,,I do get that.
+Dialogue: 0,0:09:43.30,0:09:46.65,Default,Marina,0000,0000,0000,,Yuke, the Orcs were carrying something weird!
+Dialogue: 0,0:09:46.65,0:09:47.89,Default,Yuke,0000,0000,0000,,Weird?
+Dialogue: 0,0:09:49.75,0:09:50.77,Default,Yuke,0000,0000,0000,,This is...
+Dialogue: 0,0:09:51.44,0:09:53.28,Default,Yuke,0000,0000,0000,,Great find, Marina.
+Dialogue: 0,0:09:53.53,0:09:54.91,Default,Marina,0000,0000,0000,,Is it?
+Dialogue: 0,0:09:54.91,0:09:56.05,Default,Silk,0000,0000,0000,,What is it?
+Dialogue: 0,0:09:56.05,0:10:00.00,Default,Yuke,0000,0000,0000,,It's a bit damaged, but it's \Na Memorandum of Revelation.
+Dialogue: 0,0:10:00.00,0:10:02.08,Default,Marina,0000,0000,0000,,Memorandum of Revelation?
+Dialogue: 0,0:10:02.08,0:10:05.29,Default,Yuke,0000,0000,0000,,It's an artifact that can \Nuncover hidden abilities.
+Dialogue: 0,0:10:05.29,0:10:09.29,Default,Rain,0000,0000,0000,,Why would low-ranked monsters \Nlike Orcs have that?
+Dialogue: 0,0:10:09.64,0:10:11.17,Default,Marina,0000,0000,0000,,Is it worth a lot?
+Dialogue: 0,0:10:11.17,0:10:13.36,Default,Yuke,0000,0000,0000,,As it is now, not really,
+Dialogue: 0,0:10:13.36,0:10:16.56,Default,Yuke,0000,0000,0000,,but it'd be a waste to sell it. \NI'll repair it.
+Dialogue: 0,0:10:16.56,0:10:17.78,Default,Marina,0000,0000,0000,,You can do that?
+Dialogue: 0,0:10:17.78,0:10:21.31,Default,Yuke,0000,0000,0000,,This is my time to show off \Nmy skills as an Alchemist.
+Dialogue: 0,0:10:21.31,0:10:23.81,Default,Yuke,0000,0000,0000,,If the repair works out, \None of you can use it.
+Dialogue: 0,0:10:24.09,0:10:25.81,Default,Silk,0000,0000,0000,,What happens when it's used?
+Dialogue: 0,0:10:26.24,0:10:29.03,Default,Yuke,0000,0000,0000,,The user's talents grow a bit.
+Dialogue: 0,0:10:29.03,0:10:32.39,Default,Yuke,0000,0000,0000,,For example, you might develop \Nthe capacity for a second job
+Dialogue: 0,0:10:32.39,0:10:34.30,Default,Yuke,0000,0000,0000,,or gain a new skill.
+Dialogue: 0,0:10:34.30,0:10:35.82,Default,Marina,0000,0000,0000,,I see...
+Dialogue: 0,0:10:35.82,0:10:41.09,Default,Silk,0000,0000,0000,,Then it's probably best for Marina to use it, \Nsince she only has one job right now.
+Dialogue: 0,0:10:41.09,0:10:41.66,Default,Marina,0000,0000,0000,,Huh?
+Dialogue: 0,0:10:41.66,0:10:43.83,Default,Rain,0000,0000,0000,,Yeah. I agree with that.
+Dialogue: 0,0:10:44.30,0:10:47.83,Default,Marina,0000,0000,0000,,But will I really gain the \Ncapacity for a second job?
+Dialogue: 0,0:10:47.83,0:10:49.68,Default,Marina,0000,0000,0000,,Sword Mages are rare,
+Dialogue: 0,0:10:49.68,0:10:53.84,Default,Marina,0000,0000,0000,,so they said at the temple that all my\Npotential might have gathered around it.
+Dialogue: 0,0:10:54.26,0:10:56.40,Default,Yuke,0000,0000,0000,,That's one way to look at it,
+Dialogue: 0,0:10:56.40,0:11:00.47,Default,Yuke,0000,0000,0000,,but even if it's not a job, you \Nmight discover some hidden ability.
+Dialogue: 0,0:11:00.47,0:11:01.97,Default,Marina,0000,0000,0000,,Like as a bride?!
+Dialogue: 0,0:11:02.45,0:11:04.81,Default,Yuke,0000,0000,0000,,Is that an ability?
+Dialogue: 0,0:11:06.65,0:11:07.74,Default,Yuke,0000,0000,0000,,It's a chest.
+Dialogue: 0,0:11:09.48,0:11:11.98,Default,Camerat,0000,0000,0000,,Charging...
+Dialogue: 0,0:11:15.35,0:11:16.73,Default,Marina,0000,0000,0000,,I'm happy for you, Rain!
+Dialogue: 0,0:11:17.19,0:11:20.24,Default,Yuke,0000,0000,0000,,A Magic Bag is an awesome \Nprize to find in a chest.
+Dialogue: 0,0:11:20.24,0:11:21.42,Default,Rain,0000,0000,0000,,Yeah!
+Dialogue: 0,0:11:21.42,0:11:24.07,Default,Rain,0000,0000,0000,,But is it really okay for me to keep it?
+Dialogue: 0,0:11:24.46,0:11:25.78,Default,Marina,0000,0000,0000,,Of course!
+Dialogue: 0,0:11:25.78,0:11:28.70,Default,Marina,0000,0000,0000,,Isn't it best for someone with a \Nsupport role to have one of those?
+Dialogue: 0,0:11:29.12,0:11:30.27,Default,Yuke,0000,0000,0000,,She's right.
+Dialogue: 0,0:11:30.27,0:11:33.71,Default,Yuke,0000,0000,0000,,So the next time we find a \NMagic Bag, Silk should use it.
+Dialogue: 0,0:11:34.02,0:11:35.46,Default,Silk,0000,0000,0000,,Are you sure?
+Dialogue: 0,0:11:35.77,0:11:39.45,Default,Yuke,0000,0000,0000,,Of course. They're handy for \Nstoring arrows, after all.
+Dialogue: 0,0:11:39.45,0:11:42.09,Default,Yuke,0000,0000,0000,,Not that they're really that easy to find...
+Dialogue: 0,0:11:42.50,0:11:44.97,Default,Silk,0000,0000,0000,,I won't get my hopes up, but \NI'll enjoy the search.
+Dialogue: 0,0:11:47.41,0:11:50.55,Default,Yuke,0000,0000,0000,,Okay, before we set out, let's \Nreview our gains and losses.
+Dialogue: 0,0:11:50.55,0:11:54.23,Default,Yuke,0000,0000,0000,,I only used one scroll, and I'm good on mana.
+Dialogue: 0,0:11:54.53,0:11:56.73,Default,Marina,0000,0000,0000,,I'm good, too! Doing great!
+Dialogue: 0,0:11:57.23,0:12:00.61,Default,Silk,0000,0000,0000,,I used five arrows. I have 20 remaining.
+Dialogue: 0,0:12:00.96,0:12:04.24,Default,Rain,0000,0000,0000,,My belly and my mana reserves \Nare both full again.
+Dialogue: 0,0:12:04.64,0:12:07.22,Default,Yuke,0000,0000,0000,,Good! Back to the quest, then.
+Dialogue: 0,0:12:07.22,0:12:08.76,Default,Yuke,0000,0000,0000,,Let's have fun, but be careful.
+Dialogue: 0,0:12:10.20,0:12:12.71,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\fs23\an8\3c&HE8E8E8&\pos(320,275)}Third Floor
+Dialogue: 0,0:12:13.54,0:12:16.42,Default,Yuke,0000,0000,0000,,We don't know where monsters \Nmight attack from.
+Dialogue: 0,0:12:16.42,0:12:17.58,Default,Yuke,0000,0000,0000,,Stay alert.
+Dialogue: 0,0:12:17.58,0:12:19.71,Default,Silk,0000,0000,0000,,So there are no floor bosses here?
+Dialogue: 0,0:12:20.47,0:12:23.97,Default,Yuke,0000,0000,0000,,I heard there used to be at the \Ndoor to the Abandoned City Dungeon,
+Dialogue: 0,0:12:24.64,0:12:27.72,Default,Yuke,0000,0000,0000,,but it hasn't been seen in \Nthe past ten years or so.
+Dialogue: 0,0:12:27.72,0:12:30.72,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\fs22\an8\3c&HE8E8E8&\pos(320,275)}Fourth Floor
+Dialogue: 0,0:12:28.56,0:12:34.75,top,Yuke,0000,0000,0000,,I think it was written that multiple \NShadow Stalkers guarded the door.
+Dialogue: 0,0:12:34.75,0:12:36.73,Default,Marina,0000,0000,0000,,Shadow Stalkers?
+Dialogue: 0,0:12:36.73,0:12:38.48,Default,Silk,0000,0000,0000,,So they lurk in shadows?
+Dialogue: 0,0:12:38.80,0:12:41.94,Default,Yuke,0000,0000,0000,,I've only read records. I've never seen one.
+Dialogue: 0,0:12:41.94,0:12:44.29,Default,Marina,0000,0000,0000,,What kind of monsters are they?
+Dialogue: 0,0:12:44.29,0:12:50.01,Default,Yuke,0000,0000,0000,,There are accounts saying they look like \Nsolid black mannequins with shining eyes.
+Dialogue: 0,0:12:50.01,0:12:50.97,Default,Marina,0000,0000,0000,,Like that?
+Dialogue: 0,0:12:50.97,0:12:51.58,Default,Yuke,0000,0000,0000,,Huh?
+Dialogue: 0,0:12:53.75,0:12:56.25,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\fs18\an8\3c&HE8E8E8&\pos(320,255)}Shadow Stalker
+Dialogue: 0,0:12:56.56,0:12:58.29,Default,Yuke,0000,0000,0000,,A Shadow Stalker?!
+Dialogue: 0,0:12:58.29,0:13:01.00,Default,Yuke,0000,0000,0000,,They haven't been seen in over ten years!
+Dialogue: 0,0:13:01.00,0:13:02.63,Default,Yuke,0000,0000,0000,,Be sure to get a shot!
+Dialogue: 0,0:13:03.13,0:13:04.85,Default,Camerat,0000,0000,0000,,Target locked.
+Dialogue: 0,0:13:05.96,0:13:07.01,Default,Silk,0000,0000,0000,,What shall we do?
+Dialogue: 0,0:13:07.34,0:13:09.86,Default,Yuke,0000,0000,0000,,It feels pretty creepy \Nbeing watched like this,
+Dialogue: 0,0:13:09.86,0:13:11.76,Default,Yuke,0000,0000,0000,,but the atrium can't be crossed,
+Dialogue: 0,0:13:11.76,0:13:14.43,Default,Yuke,0000,0000,0000,,so I don't think it'll attack \Nus right away or anything.
+Dialogue: 0,0:13:18.72,0:13:19.77,Default,Silk,0000,0000,0000,,It got across!
+Dialogue: 0,0:13:22.86,0:13:24.80,Default,Yuke,0000,0000,0000,,Here it comes! Prepare for battle!
+Dialogue: 0,0:13:24.80,0:13:27.57,Default,Yuke,0000,0000,0000,,Check! Scroll of Multi-Enchant!
+Dialogue: 0,0:13:26.57,0:13:27.57,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFFFF42&\bord1\fade(300,1)\3c&HBE8F26&\shad1\4c&HBE8F26&\pos(114.827,192.491)\frz4.235}Piercing
+Dialogue: 0,0:13:26.57,0:13:27.57,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFAF9F5&\bord1\fade(300,1)\3c&H86A5B4&\shad1\4c&H7FA5B4&\frz0.04059\pos(141.858,311.697)}Shield
+Dialogue: 0,0:13:26.57,0:13:27.57,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&H69FEF5&\bord1\fade(300,1)\3c&H669596&\shad1\4c&H648B92&\frz0.3\pos(461.46,313.286)}Sharpness
+Dialogue: 0,0:13:26.57,0:13:27.57,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HE88395&\bord1\fade(300,1)\3c&HBBAC9F&\shad1\4c&HB8BA8E&\frz6.69\pos(522.678,186.134)}Endurance
+Dialogue: 0,0:13:32.38,0:13:33.58,Default,Marina,0000,0000,0000,,I'm ready anytime!
+Dialogue: 0,0:13:38.29,0:13:39.29,Default,Rain,0000,0000,0000,,Marina!
+Dialogue: 0,0:13:39.81,0:13:41.17,Default,Yuke,0000,0000,0000,,What was that?!
+Dialogue: 0,0:13:41.17,0:13:43.84,Default,Yuke,0000,0000,0000,,It shattered Multi-Enchant's magic barrier?!
+Dialogue: 0,0:13:45.28,0:13:46.21,Default,Rain,0000,0000,0000,,Marina!
+Dialogue: 0,0:13:47.26,0:13:49.85,Default,Rain,0000,0000,0000,,God, heal the wounded ones!
+Dialogue: 0,0:13:49.85,0:13:50.97,Default,Rain,0000,0000,0000,,Healing!
+Dialogue: 0,0:13:54.06,0:13:55.10,Default,Yuke,0000,0000,0000,,What did you do?!
+Dialogue: 0,0:13:59.86,0:14:01.27,Default,Yuke,0000,0000,0000,,Is it coming?
+Dialogue: 0,0:14:01.27,0:14:02.61,Default,Yuke,0000,0000,0000,,Protection!
+Dialogue: 0,0:14:01.27,0:14:02.61,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFFFF42&\bord1\fade(300,1)\3c&H84A95C&\shad1\4c&H5F9053&\pos(502.968,279.124)\frz9.503}Protection
+Dialogue: 0,0:14:07.09,0:14:10.63,italics,Yuke,0000,0000,0000,,I get it! It destroys magic barriers!
+Dialogue: 0,0:14:10.63,0:14:11.49,italics,Yuke,0000,0000,0000,,In that case...
+Dialogue: 0,0:14:12.99,0:14:14.12,Default,Yuke,0000,0000,0000,,Blink Shadow!
+Dialogue: 0,0:14:14.12,0:14:15.12,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFFFF42&\bord1\fade(500,1)\3c&HBE8F26&\shad1\4c&HBE8F26&\pos(109.262,305.339)\frz7.977}Blink Shadow
+Dialogue: 0,0:14:18.12,0:14:19.36,Default,Yuke,0000,0000,0000,,Critical Weapon!
+Dialogue: 0,0:14:19.36,0:14:20.63,Default,Yuke,0000,0000,0000,,Enchant Saint!
+Dialogue: 0,0:14:20.63,0:14:21.63,Default,Yuke,0000,0000,0000,,Flame Scratch!
+Dialogue: 0,0:14:21.63,0:14:22.50,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFFFF42&\bord1\3c&HBE8F26&\shad1\4c&HBE8F26&\move(588.721,164.834,554.479,399.114)\frz9.387}Critical\N Weapon
+Dialogue: 0,0:14:21.88,0:14:23.21,sign_generic,Text,0000,0000,0000,,{\move(200.745,5.099,144.298,381.788)\b1\c&HFBFF3A&\3c&HA2BD61&\4c&H9AB75F&\shad2\bord1}Enchant Saint
+Dialogue: 0,0:14:22.38,0:14:23.63,sign_generic,Text,0000,0000,0000,,{\move(309.665,-0.464,262.758,345.695)\b1\bord1\shad2\4c&HA47B9C&\3c&HB17D9E&\c&H54FFF2&}Flame Scratch
+Dialogue: 0,0:14:23.63,0:14:24.38,Default,Yuke,0000,0000,0000,,Take this!
+Dialogue: 0,0:14:27.88,0:14:32.14,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HF400E6&\bord1\fs25\fade(500,1)\3c&HCBAB75&\shad1\4c&HD2B071&\frz20.97\pos(188.765,283.882)}Curse
+Dialogue: 0,0:14:29.19,0:14:32.14,italics,Yuke,0000,0000,0000,,No... This is Dark Magic!
+Dialogue: 0,0:14:32.84,0:14:34.58,italics,Yuke,0000,0000,0000,,This is hopeless, guys...
+Dialogue: 0,0:14:35.11,0:14:36.39,italics,Yuke,0000,0000,0000,,Please get away...
+Dialogue: 0,0:14:36.85,0:14:38.00,Default,Silk,0000,0000,0000,,Yuke!
+Dialogue: 0,0:14:42.23,0:14:45.57,Default,Rain,0000,0000,0000,,Great one, please protect us!
+Dialogue: 0,0:14:45.57,0:14:46.99,Default,Rain,0000,0000,0000,,Holy Shield!
+Dialogue: 0,0:14:46.99,0:14:48.49,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFAF4F6&\bord1\fade(300,1)\3c&H8F7BB2&\shad1\4c&H957CB5&\frz359.9\pos(163.324,118.584)}Holy Shield
+Dialogue: 0,0:14:49.58,0:14:50.99,Default,Silk,0000,0000,0000,,Dryads...
+Dialogue: 0,0:14:56.06,0:14:57.87,Default,Rain,0000,0000,0000,,Why?! He isn't breathing!
+Dialogue: 0,0:14:57.87,0:15:00.72,Default,Silk,0000,0000,0000,,Rain! Focus on the enemy in front of—
+Dialogue: 0,0:15:02.67,0:15:04.24,Default,Marina,0000,0000,0000,,Silk, you okay?!
+Dialogue: 0,0:15:04.24,0:15:05.31,Default,Silk,0000,0000,0000,,Yes...
+Dialogue: 0,0:15:05.31,0:15:07.51,Default,Silk,0000,0000,0000,,Rain! Give Marina an Enchant Saint!
+Dialogue: 0,0:15:07.51,0:15:10.88,Default,Rain,0000,0000,0000,,Holy light, inhabit the \Nblade of the righteous!
+Dialogue: 0,0:15:10.88,0:15:11.89,Default,Rain,0000,0000,0000,,Enchant Saint!
+Dialogue: 0,0:15:12.64,0:15:14.39,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFFFF42&\bord1\fade(500,1)\3c&H74A779&\shad1\4c&H74A779&\pos(532.219,252.889)}Enchant Saint
+Dialogue: 0,0:15:16.00,0:15:17.14,Default,Silk,0000,0000,0000,,It won't hold still!
+Dialogue: 0,0:15:17.14,0:15:19.41,Default,Rain,0000,0000,0000,,Then I'll use Wide-range Magic.
+Dialogue: 0,0:15:19.41,0:15:24.77,Default,Rain,0000,0000,0000,,Pebbles of ice, rain down from the sky \Nlike comets and strike the evil ones!
+Dialogue: 0,0:15:24.77,0:15:27.78,Default,Rain,0000,0000,0000,,Grade 4 Magic: Ice Gravel!
+Dialogue: 0,0:15:26.40,0:15:27.78,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFFFF42&\bord1\fade(300,1)\3c&H769C47&\shad1\4c&H81A751&\pos(105.286,275.935)}Ice Gravel
+Dialogue: 0,0:15:29.52,0:15:31.03,Default,Marina,0000,0000,0000,,It disappeared?! Where—
+Dialogue: 0,0:15:32.64,0:15:34.66,Default,Rain,0000,0000,0000,,Marina! I'll use Healing Magic right—
+Dialogue: 0,0:15:35.78,0:15:37.21,Default,Silk,0000,0000,0000,,You two...
+Dialogue: 0,0:15:41.79,0:15:42.96,Default,Silk,0000,0000,0000,,It's still so...
+Dialogue: 0,0:15:42.96,0:15:44.71,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HF600CD&\bord1\3c&H889264&\shad1\4c&H889264&\frz19.96\pos(540.186,280.275)}Eclipse\N Cannon
+Dialogue: 0,0:15:48.34,0:15:50.55,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HF7FEF7&\bord1\fade(300,1)\3c&H9974CB&\shad1\fs15\4c&H9C6EDA&\pos(560.839,305.339)\frz21.4}Scroll of \NLight Shield
+Dialogue: 0,0:15:48.34,0:15:50.55,Default,Yuke,0000,0000,0000,,Scroll of Light Shield!
+Dialogue: 0,0:15:53.59,0:15:54.34,Default,Silk,0000,0000,0000,,Mr. Feldio!
+Dialogue: 0,0:15:54.34,0:15:55.68,Default,Marina/Rain,0000,0000,0000,,Yuke!
+Dialogue: 0,0:15:55.96,0:15:57.94,Default,Silk,0000,0000,0000,,Are you all right, Mr. Feldio?!
+Dialogue: 0,0:15:56.22,0:15:57.56,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(250,250)\fs18\an8\3c&HE8E8E8&\pos(364.522,271.821)}Body Double Protection
+Dialogue: 0,0:15:57.94,0:16:00.93,Default,Yuke,0000,0000,0000,,You've got a lot of nerve \Nhurting my partymates!
+Dialogue: 0,0:16:00.93,0:16:03.06,sign_generic,Text,0000,0000,0000,,{\frz10.16\b1\pos(137.142,216.49)\3c&H9DBFE7&\4c&H9BC1E7&\bord1\shad2\c&HF0FCFC&}Snare
+Dialogue: 0,0:16:01.36,0:16:03.06,Default,Yuke,0000,0000,0000,,1,000 Snares!
+Dialogue: 0,0:16:05.88,0:16:09.07,Default,Yuke,0000,0000,0000,,Paralyze! Slow! Collapse! \NBlindness! Venom! Chains!
+Dialogue: 0,0:16:09.61,0:16:10.69,sign_generic,Text,0000,0000,0000,,{\fade(400,1)\b1\shad2\bord1\c&H61B037&\3c&H404F40&\4c&H404F40&\pos(70.36,156.887)\frz348.6}Slow
+Dialogue: 0,0:16:09.61,0:16:10.69,sign_generic,Text,0000,0000,0000,,{\fade(400,1)\b1\shad2\bord1\c&HD572E5&\3c&H955473&\4c&H8F5769&\frz7.365\pos(578.385,171.987)}Paralyze
+Dialogue: 0,0:16:09.61,0:16:10.69,sign_generic,Text,0000,0000,0000,,{\fade(400,1)\b1\shad2\bord1\c&HDFF9F4&\3c&HA166A9&\4c&HA166A9&\frz336.1\fs18\pos(269.913,166.424)}Blindness
+Dialogue: 0,0:16:09.61,0:16:10.69,sign_generic,Text,0000,0000,0000,,{\fade(400,1)\b1\shad2\bord1\c&HD572E5&\3c&H90886D&\fs17\4c&H90886D&\frz356\pos(380.422,180.729)}Venom
+Dialogue: 0,0:16:09.61,0:16:10.69,sign_generic,Text,0000,0000,0000,,{\fade(400,1)\b1\shad2\bord1\c&HEEB81F&\3c&H92994E&\fs17\4c&H758F55&\frz359.6\pos(487.751,306.292)}Collapse
+Dialogue: 0,0:16:09.61,0:16:10.69,sign_generic,Text,0000,0000,0000,,{\fade(400,1)\b1\shad2\bord1\c&H32FF57&\3c&H528A75&\4c&H41975B&\frz347\pos(176.1,155.299)}Chains
+Dialogue: 0,0:16:11.06,0:16:11.95,Default,Yuke,0000,0000,0000,,Gravity!
+Dialogue: 0,0:16:13.95,0:16:16.45,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFFFFFF&\bord1\fade(800,1)\shad1\3c&HB8B3CD&\4c&HBEB4DC&\pos(320,305.47)}Heal
+Dialogue: 0,0:16:17.03,0:16:19.34,Default,Silk,0000,0000,0000,,Grade 4 Spiritual Magic:
+Dialogue: 0,0:16:22.33,0:16:23.96,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&H88FEE7&\bord1\fade(300,1)\shad1\3c&H92B990&\4c&H90B490&\pos(530.672,295.907)\frz19.28}Ivy Maiden
+Dialogue: 0,0:16:22.64,0:16:23.96,Default,Silk,0000,0000,0000,,Ivy Maiden!
+Dialogue: 0,0:16:23.96,0:16:25.46,Default,Marina,0000,0000,0000,,Magic Blade!
+Dialogue: 0,0:16:29.35,0:16:32.43,Default,Rain,0000,0000,0000,,Guide them to peace in the heavens above!
+Dialogue: 0,0:16:32.43,0:16:33.59,Default,Rain,0000,0000,0000,,Turn Undead!
+Dialogue: 0,0:16:43.22,0:16:44.85,Default,Marina,0000,0000,0000,,That was amazing, Yuke!
+Dialogue: 0,0:16:45.83,0:16:48.98,Default,Yuke,0000,0000,0000,,Y-Yeah? I'm just... glad you're all okay...
+Dialogue: 0,0:16:48.98,0:16:52.27,Default,Rain,0000,0000,0000,,Yuke, Marina is a girl coming of age.
+Dialogue: 0,0:16:52.27,0:16:53.83,Default,Rain,0000,0000,0000,,You shouldn't hug her too long.
+Dialogue: 0,0:16:53.83,0:16:56.46,Default,Yuke,0000,0000,0000,,H-Hey! I'm not the one doing it!
+Dialogue: 0,0:16:56.46,0:16:57.37,Default,Marina,0000,0000,0000,,Oh! Sorry!
+Dialogue: 0,0:16:58.71,0:17:01.64,Default,Yuke,0000,0000,0000,,Anyway, I can't believe \Nit jumped down like that.
+Dialogue: 0,0:17:01.64,0:17:04.87,Default,Yuke,0000,0000,0000,,If you hadn't spotted it, I would've \Nbeen hit by a surprise attack.
+Dialogue: 0,0:17:05.23,0:17:06.75,Default,Marina,0000,0000,0000,,It was just luck!
+Dialogue: 0,0:17:07.14,0:17:08.76,Default,Yuke,0000,0000,0000,,Still, thanks.
+Dialogue: 0,0:17:09.47,0:17:11.38,Default,Yuke,0000,0000,0000,,Rain, what did you make of that thing?
+Dialogue: 0,0:17:11.77,0:17:14.53,Default,Rain,0000,0000,0000,,It was undead, but its mana was in disarray.
+Dialogue: 0,0:17:14.53,0:17:16.38,Default,Rain,0000,0000,0000,,I don't think it's something \Nthat should exist.
+Dialogue: 0,0:17:16.98,0:17:18.06,Default,Yuke,0000,0000,0000,,I thought so.
+Dialogue: 0,0:17:18.59,0:17:20.25,Default,Yuke,0000,0000,0000,,It shouldn't have been able to pass through
+Dialogue: 0,0:17:20.25,0:17:22.78,Default,Yuke,0000,0000,0000,,that impassable atrium to \Ntravel between floors.
+Dialogue: 0,0:17:23.86,0:17:25.02,Default,Yuke,0000,0000,0000,,This looks a lot like...
+Dialogue: 0,0:17:25.41,0:17:26.77,Default,Rain,0000,0000,0000,,...an Overflow.
+Dialogue: 0,0:17:29.25,0:17:31.20,Default,Silk,0000,0000,0000,,Mr. Feldio, what should we do?
+Dialogue: 0,0:17:31.20,0:17:32.90,Default,Yuke,0000,0000,0000,,We're on the bottom floor.
+Dialogue: 0,0:17:32.90,0:17:34.48,Default,Yuke,0000,0000,0000,,Let's finish the quest first.
+Dialogue: 0,0:17:34.48,0:17:36.86,Default,Marina,0000,0000,0000,,Should we let everyone \Nknow with a livestream?
+Dialogue: 0,0:17:37.34,0:17:39.70,Default,Yuke,0000,0000,0000,,You're all wearing armor that \Nhasn't been made public yet.
+Dialogue: 0,0:17:39.70,0:17:42.72,Default,Yuke,0000,0000,0000,,I'd rather not livestream \Nwithout the client's consent.
+Dialogue: 0,0:17:42.72,0:17:44.50,Default,Yuke,0000,0000,0000,,If we do, it'll be a last resort.
+Dialogue: 0,0:17:44.50,0:17:48.37,Default,Marina,0000,0000,0000,,Right... It's still just \Nsomething kinda weird.
+Dialogue: 0,0:17:48.85,0:17:52.19,Default,Yuke,0000,0000,0000,,We'll report to the Adventurer's Guild \Nin Qualto once the quest is done
+Dialogue: 0,0:17:52.19,0:17:54.24,Default,Yuke,0000,0000,0000,,and have them build a team to investigate.
+Dialogue: 0,0:17:54.24,0:17:59.78,Default,Yuke,0000,0000,0000,,I'm sure Earthys won't mind the guild \Nwatching our footage for investigative purposes.
+Dialogue: 0,0:17:59.78,0:18:00.89,Default,Yuke,0000,0000,0000,,Okay, let's get going.
+Dialogue: 0,0:18:01.35,0:18:02.90,Default,Rain,0000,0000,0000,,Wait, Yuke.
+Dialogue: 0,0:18:05.64,0:18:07.83,Default,Rain,0000,0000,0000,,Let me heal your wounds.
+Dialogue: 0,0:18:07.83,0:18:10.97,Default,Rain,0000,0000,0000,,This is not the time to rush things. Right?
+Dialogue: 0,0:18:11.61,0:18:14.15,Default,Rain,0000,0000,0000,,God, heal the wounded ones.
+Dialogue: 0,0:18:14.15,0:18:15.44,Default,Rain,0000,0000,0000,,Healing.
+Dialogue: 0,0:18:20.64,0:18:22.87,Default,Rain,0000,0000,0000,,I understand your concern,
+Dialogue: 0,0:18:22.87,0:18:26.45,Default,Rain,0000,0000,0000,,but we're proper adventurers now, too.
+Dialogue: 0,0:18:27.14,0:18:28.92,Default,Yuke,0000,0000,0000,,You're right. Sorry.
+Dialogue: 0,0:18:29.28,0:18:31.92,Default,Rain,0000,0000,0000,,Don't bear everything alone. It's not good.
+Dialogue: 0,0:18:32.30,0:18:32.98,Default,Yuke,0000,0000,0000,,Right.
+Dialogue: 0,0:18:34.08,0:18:35.17,Default,Rain,0000,0000,0000,,Right.
+Dialogue: 0,0:18:35.17,0:18:37.32,Default,Rain,0000,0000,0000,,Everyone, check your gains and losses.
+Dialogue: 0,0:18:37.32,0:18:40.18,Default,Rain,0000,0000,0000,,I only lost a bit of mana. I'm fine.
+Dialogue: 0,0:18:40.18,0:18:42.16,Default,Silk,0000,0000,0000,,No problems for me, either.
+Dialogue: 0,0:18:42.16,0:18:43.56,Default,Marina,0000,0000,0000,,I'm good, too!
+Dialogue: 0,0:18:44.16,0:18:45.78,Default,Yuke,0000,0000,0000,,No problems here.
+Dialogue: 0,0:18:45.78,0:18:47.09,Default,Yuke,0000,0000,0000,,Refresh Mana.
+Dialogue: 0,0:18:51.39,0:18:52.81,Default,Rain,0000,0000,0000,,Thanks, Yuke.
+Dialogue: 0,0:18:53.43,0:18:55.18,Default,Yuke,0000,0000,0000,,Thank you for the healing.
+Dialogue: 0,0:18:58.32,0:19:01.57,Default,Marina,0000,0000,0000,,So this is the deepest part \Nof the Aion Ruins Dungeon?
+Dialogue: 0,0:19:02.64,0:19:06.20,Default,Yuke,0000,0000,0000,,And this is the entrance to the \NAu Dread Abandoned City Dungeon.
+Dialogue: 0,0:19:06.20,0:19:08.20,Default,Marina,0000,0000,0000,,It looks... pretty impressive.
+Dialogue: 0,0:19:08.76,0:19:12.37,Default,Yuke,0000,0000,0000,,It's said that the Abandoned City Dungeon \Npart is where people once lived,
+Dialogue: 0,0:19:12.37,0:19:16.71,Default,Yuke,0000,0000,0000,,and the ruins here used to be a \Nbuilding full of different shops.
+Dialogue: 0,0:19:16.71,0:19:20.14,Default,Marina,0000,0000,0000,,What's inside Au Dread, then?
+Dialogue: 0,0:19:20.14,0:19:24.15,Default,Yuke,0000,0000,0000,,It's our job as adventurers to find out.
+Dialogue: 0,0:19:24.15,0:19:26.97,Default,Yuke,0000,0000,0000,,It's one of the dungeons that \Nhasn't been traversed yet.
+Dialogue: 0,0:19:27.30,0:19:32.12,Default,Silk,0000,0000,0000,,Which means there may be an \NAbyss Gate at its deepest point.
+Dialogue: 0,0:19:32.12,0:19:33.44,Default,Yuke,0000,0000,0000,,It's possible.
+Dialogue: 0,0:19:33.44,0:19:34.48,Default,Marina,0000,0000,0000,,Really?
+Dialogue: 0,0:19:34.48,0:19:38.32,Default,Rain,0000,0000,0000,,Yeah. Some say Abyss Gates are \Nartifacts built by people
+Dialogue: 0,0:19:38.32,0:19:41.31,Default,Rain,0000,0000,0000,,of an ancient civilization to \Nallow passage to other worlds.
+Dialogue: 0,0:19:41.31,0:19:43.72,Default,Rain,0000,0000,0000,,So they might be in various locations.
+Dialogue: 0,0:19:43.72,0:19:46.82,Default,Marina,0000,0000,0000,,Oh, I get it! You're so smart, Rain!
+Dialogue: 0,0:19:48.23,0:19:52.00,Default,Yuke,0000,0000,0000,,Okay, we just need to touch this \Ndoor, and the quest is complete.
+Dialogue: 0,0:19:55.25,0:19:57.75,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\fs23\an8\3c&HE8E8E8&\pos(320,275)}Qualto Adventurer's Guild
+Dialogue: 0,0:19:59.24,0:20:01.63,Default,Yuke,0000,0000,0000,,I've made my report. Good work, everyone.
+Dialogue: 0,0:20:01.63,0:20:04.53,Default,Rain,0000,0000,0000,,You did more work than any of us.
+Dialogue: 0,0:20:04.53,0:20:05.51,Default,Rain,0000,0000,0000,,You must be exhausted.
+Dialogue: 0,0:20:05.94,0:20:08.51,Default,Yuke,0000,0000,0000,,Nah, this is nothing!
+Dialogue: 0,0:20:09.31,0:20:10.43,Default,Silk,0000,0000,0000,,What did the guild say?
+Dialogue: 0,0:20:10.43,0:20:13.67,Default,Yuke,0000,0000,0000,,I reported our quest completion, \Nfootage submission,
+Dialogue: 0,0:20:13.67,0:20:16.72,Default,Yuke,0000,0000,0000,,and the Shadow Stalker's existence.
+Dialogue: 0,0:20:16.72,0:20:18.74,Default,Yuke,0000,0000,0000,,They might want to interview us,
+Dialogue: 0,0:20:18.74,0:20:22.57,Default,Yuke,0000,0000,0000,,so let's take the next two days off, like \Nwe planned, and stay here in Qualto.
+Dialogue: 0,0:20:22.87,0:20:25.74,Default,Marina,0000,0000,0000,,I'm in! Let's all go on a date together!
+Dialogue: 0,0:20:25.74,0:20:27.69,Default,Silk,0000,0000,0000,,I'm not familiar with this town,
+Dialogue: 0,0:20:27.69,0:20:30.16,Default,Silk,0000,0000,0000,,so I'd appreciate it if you'd show me around.
+Dialogue: 0,0:20:30.16,0:20:33.58,Default,Rain,0000,0000,0000,,I want to go see all the \Nartifacts with Yuke, too!
+Dialogue: 0,0:20:34.15,0:20:38.35,Default,Yuke,0000,0000,0000,,Okay. If they call us for an interview, \Nthey'll want all four of us, anyway.
+Dialogue: 0,0:20:38.35,0:20:40.03,Default,Yuke,0000,0000,0000,,Let's all go sightseeing tomorrow.
+Dialogue: 0,0:20:40.03,0:20:43.14,Default,Marina,0000,0000,0000,,Sweet! I wanna go to a \Nplace that has good food!
+Dialogue: 0,0:20:43.14,0:20:46.13,Default,Silk,0000,0000,0000,,I'd like to visit the botanical \Ngarden this town is known for.
+Dialogue: 0,0:20:46.13,0:20:48.96,Default,Rain,0000,0000,0000,,I want to go to the artifact bazaar!
+Dialogue: 0,0:20:48.96,0:20:52.16,Default,Yuke,0000,0000,0000,,I'm not sure we can do \Nall that in one visit...
+Dialogue: 0,0:20:52.16,0:20:55.33,Default,Yuke,0000,0000,0000,,Okay, let's come up with a plan over dinner.
+Dialogue: 0,0:20:55.33,0:20:58.63,Default,Yuke,0000,0000,0000,,There's a place just ahead that \Nserves great chicken dishes.
+Dialogue: 0,0:20:58.63,0:21:00.73,Default,Marina,0000,0000,0000,,You're always on top of things, Yuke!
+Dialogue: 0,0:21:01.85,0:21:03.01,Default,Yuke,0000,0000,0000,,Leave it to me.
+Dialogue: 0,0:21:03.01,0:21:06.45,Default,Yuke,0000,0000,0000,,Post-adventure support \Nis part of my job, too!
+Dialogue: 0,0:21:10.91,0:21:12.52,top,Marina,0000,0000,0000,,That was so silly!
+Dialogue: 0,0:21:12.35,0:21:13.53,Default,Yuke,0000,0000,0000,,Okay, let's go!
+Dialogue: 0,0:21:12.52,0:21:13.49,top,Silk,0000,0000,0000,,It was!
+Dialogue: 0,0:22:45.00,0:22:50.01,sign_generic,Title,0000,0000,0000,,{\pos(320,140)\b1\c&H2B19DC&\bord1.5\3c&HF5F5F5&}Mission
+Dialogue: 0,0:22:46.54,0:22:48.44,italics,Camerat,0000,0000,0000,,Next time, "Mission."
+
+ 

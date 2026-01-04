@@ -1,0 +1,81 @@
+[Script Info]
+Title: English (US)
+ScaledBorderAndShadow: yes
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: sign_generic,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0010,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:01:40.12,0:01:47.08,sign_generic,Title,0000,0000,0000,,{\an8\b1\fnGeorgia\fs18\blur2\bord1.5\c&H331F18&\3c&HCBCBCB&}I Left My A-Rank Party to Help My Former \NStudents Reach the Dungeon Depths
+Dialogue: 0,0:03:01.95,0:03:08.00,sign_generic,Title,0000,0000,0000,,{\b1\c&H2B19DC&\bord1.5\3c&HF5F5F5&\fade(450,450)\fs12\an7\pos(424.253,295.236)}Episode 4:
+Dialogue: 0,0:03:01.95,0:03:08.00,sign_generic,Title,0000,0000,0000,,{\b1\c&H2B19DC&\bord1.5\3c&HF5F5F5&\fade(450,450)\fs15\an8\pos(541.458,268.215)}Shadow Stalker
+Dialogue: 0,0:04:16.77,0:04:19.90,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\fs23\an8\3c&HE8E8E8&\pos(320,275)}Aion Ruins Dungeon, First Floor
+Dialogue: 0,0:04:33.50,0:04:38.63,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,200)\fs18\an8\3c&HE8E8E8&\pos(550.559,125.596)\c&HE4ECEA&\bord0}Aion Ruins Dungeon
+Dialogue: 0,0:04:35.75,0:04:38.63,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(200,200)\fs15\an8\3c&HE8E8E8&\c&HE4ECEA&\bord0\pos(135.553,126.391)}Au Dread Abandoned City Dungeon
+Dialogue: 0,0:06:01.09,0:06:04.59,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\fs22\an8\3c&HE8E8E8&\pos(320,275)}Second Floor
+Dialogue: 0,0:07:08.82,0:07:12.32,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\fs25\an8\3c&HE8E8E8&\pos(320,272.616)}Orcs
+Dialogue: 0,0:07:52.82,0:07:54.32,sign_generic,Text,0000,0000,0000,,{\b1\bord0\shad1\c&H69FAEE&\bord1\fade(400,1)\3c&H588C91&\4c&H588C91&\pos(393.948,97.74)}Enhanced Stamina
+Dialogue: 0,0:07:53.07,0:07:54.32,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&H3100E6&\bord1\fade(300,1)\shad1\3c&H874D7E&\4c&H874D7E&\fs15\frz6.841\pos(118.846,295.907)}Enhanced\N Arm Strength
+Dialogue: 0,0:07:53.32,0:07:54.32,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HECFF51&\bord1\fade(300,1)\3c&HBE8F26&\shad1\4c&HBE8F26&\fs15\frz8.694\pos(566.405,283.088)}Enhanced \NLeg Strength
+Dialogue: 0,0:08:24.94,0:08:27.06,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HA926D5&\bord1\fade(500,1)\3c&H995B7B&\shad1\4c&H946174&\frz9.276\pos(526.653,248.121)}Paralyze
+Dialogue: 0,0:08:25.19,0:08:27.06,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&H50C852&\bord1\fade(500,1)\3c&H324923&\shad1\4c&H3C592A&\frz7.719\pos(339.821,169.445)}Slow
+Dialogue: 0,0:12:10.20,0:12:12.71,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\fs23\an8\3c&HE8E8E8&\pos(320,275)}Third Floor
+Dialogue: 0,0:12:27.72,0:12:30.72,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\fs22\an8\3c&HE8E8E8&\pos(320,275)}Fourth Floor
+Dialogue: 0,0:12:53.75,0:12:56.25,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\fs18\an8\3c&HE8E8E8&\pos(320,255)}Shadow Stalker
+Dialogue: 0,0:13:26.57,0:13:27.57,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFFFF42&\bord1\fade(300,1)\3c&HBE8F26&\shad1\4c&HBE8F26&\pos(114.827,192.491)\frz4.235}Piercing
+Dialogue: 0,0:13:26.57,0:13:27.57,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFAF9F5&\bord1\fade(300,1)\3c&H86A5B4&\shad1\4c&H7FA5B4&\frz0.04059\pos(141.858,311.697)}Shield
+Dialogue: 0,0:13:26.57,0:13:27.57,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&H69FEF5&\bord1\fade(300,1)\3c&H669596&\shad1\4c&H648B92&\frz0.3\pos(461.46,313.286)}Sharpness
+Dialogue: 0,0:13:26.57,0:13:27.57,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HE88395&\bord1\fade(300,1)\3c&HBBAC9F&\shad1\4c&HB8BA8E&\frz6.69\pos(522.678,186.134)}Endurance
+Dialogue: 0,0:14:01.27,0:14:02.61,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFFFF42&\bord1\fade(300,1)\3c&H84A95C&\shad1\4c&H5F9053&\pos(502.968,279.124)\frz9.503}Protection
+Dialogue: 0,0:14:14.12,0:14:15.12,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFFFF42&\bord1\fade(500,1)\3c&HBE8F26&\shad1\4c&HBE8F26&\pos(109.262,305.339)\frz7.977}Blink Shadow
+Dialogue: 0,0:14:21.63,0:14:22.50,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFFFF42&\bord1\3c&HBE8F26&\shad1\4c&HBE8F26&\move(588.721,164.834,554.479,399.114)\frz9.387}Critical\N Weapon
+Dialogue: 0,0:14:21.88,0:14:23.21,sign_generic,Text,0000,0000,0000,,{\move(200.745,5.099,144.298,381.788)\b1\c&HFBFF3A&\3c&HA2BD61&\4c&H9AB75F&\shad2\bord1}Enchant Saint
+Dialogue: 0,0:14:22.38,0:14:23.63,sign_generic,Text,0000,0000,0000,,{\move(309.665,-0.464,262.758,345.695)\b1\bord1\shad2\4c&HA47B9C&\3c&HB17D9E&\c&H54FFF2&}Flame Scratch
+Dialogue: 0,0:14:27.88,0:14:32.14,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HF400E6&\bord1\fs25\fade(500,1)\3c&HCBAB75&\shad1\4c&HD2B071&\frz20.97\pos(188.765,283.882)}Curse
+Dialogue: 0,0:14:46.99,0:14:48.49,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFAF4F6&\bord1\fade(300,1)\3c&H8F7BB2&\shad1\4c&H957CB5&\frz359.9\pos(163.324,118.584)}Holy Shield
+Dialogue: 0,0:15:12.64,0:15:14.39,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFFFF42&\bord1\fade(500,1)\3c&H74A779&\shad1\4c&H74A779&\pos(532.219,252.889)}Enchant Saint
+Dialogue: 0,0:15:26.40,0:15:27.78,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFFFF42&\bord1\fade(300,1)\3c&H769C47&\shad1\4c&H81A751&\pos(105.286,275.935)}Ice Gravel
+Dialogue: 0,0:15:42.96,0:15:44.71,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HF600CD&\bord1\3c&H889264&\shad1\4c&H889264&\frz19.96\pos(540.186,280.275)}Eclipse\N Cannon
+Dialogue: 0,0:15:48.34,0:15:50.55,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HF7FEF7&\bord1\fade(300,1)\3c&H9974CB&\shad1\fs15\4c&H9C6EDA&\pos(560.839,305.339)\frz21.4}Scroll of \NLight Shield
+Dialogue: 0,0:15:56.22,0:15:57.56,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(250,250)\fs18\an8\3c&HE8E8E8&\pos(364.522,271.821)}Body Double Protection
+Dialogue: 0,0:16:00.93,0:16:03.06,sign_generic,Text,0000,0000,0000,,{\frz10.16\b1\pos(137.142,216.49)\3c&H9DBFE7&\4c&H9BC1E7&\bord1\shad2\c&HF0FCFC&}Snare
+Dialogue: 0,0:16:09.61,0:16:10.69,sign_generic,Text,0000,0000,0000,,{\fade(400,1)\b1\shad2\bord1\c&H61B037&\3c&H404F40&\4c&H404F40&\pos(70.36,156.887)\frz348.6}Slow
+Dialogue: 0,0:16:09.61,0:16:10.69,sign_generic,Text,0000,0000,0000,,{\fade(400,1)\b1\shad2\bord1\c&HD572E5&\3c&H955473&\4c&H8F5769&\frz7.365\pos(578.385,171.987)}Paralyze
+Dialogue: 0,0:16:09.61,0:16:10.69,sign_generic,Text,0000,0000,0000,,{\fade(400,1)\b1\shad2\bord1\c&HDFF9F4&\3c&HA166A9&\4c&HA166A9&\frz336.1\fs18\pos(269.913,166.424)}Blindness
+Dialogue: 0,0:16:09.61,0:16:10.69,sign_generic,Text,0000,0000,0000,,{\fade(400,1)\b1\shad2\bord1\c&HD572E5&\3c&H90886D&\fs17\4c&H90886D&\frz356\pos(380.422,180.729)}Venom
+Dialogue: 0,0:16:09.61,0:16:10.69,sign_generic,Text,0000,0000,0000,,{\fade(400,1)\b1\shad2\bord1\c&HEEB81F&\3c&H92994E&\fs17\4c&H758F55&\frz359.6\pos(487.751,306.292)}Collapse
+Dialogue: 0,0:16:09.61,0:16:10.69,sign_generic,Text,0000,0000,0000,,{\fade(400,1)\b1\shad2\bord1\c&H32FF57&\3c&H528A75&\4c&H41975B&\frz347\pos(176.1,155.299)}Chains
+Dialogue: 0,0:16:13.95,0:16:16.45,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&HFFFFFF&\bord1\fade(800,1)\shad1\3c&HB8B3CD&\4c&HBEB4DC&\pos(320,305.47)}Heal
+Dialogue: 0,0:16:22.33,0:16:23.96,sign_generic,Text,0000,0000,0000,,{\b1\bord0\c&H88FEE7&\bord1\fade(300,1)\shad1\3c&H92B990&\4c&H90B490&\pos(530.672,295.907)\frz19.28}Ivy Maiden
+Dialogue: 0,0:19:55.25,0:19:57.75,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(450,1)\fs23\an8\3c&HE8E8E8&\pos(320,275)}Qualto Adventurer's Guild
+Dialogue: 0,0:22:45.00,0:22:49.97,sign_generic,Title,0000,0000,0000,,{\pos(320,140)\b1\c&H2B19DC&\bord1.5\3c&HF5F5F5&}Mission
+
+ 
